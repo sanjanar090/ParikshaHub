@@ -1,0 +1,71 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261219102613
+Username: LAPTOP-G94MB3A7\91868
+RunAs User: LAPTOP-G94MB3A7\91868
+Configuration Name: 
+Machine: LAPTOP-G94MB3A7 (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\91868\AppData\Local\Programs\Microsoft VS Code\8a14f0cc1b\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Process ID: 33156
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is .\tests\scenario-smoke-results.txt
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5c91868\x5cDocuments\x5cparikshahubPS C:\Users\91868\Documents\parikshahub> ]633;B
+PS>.\tests\scenario-smoke.ps1
+
+SCENARIO 1 - PAYMENT IDEMPOTENCY
+PASS: Repeated payment returns same payment
+PASS: Payment callback succeeds
+PASS: Duplicate callback is idempotent
+
+SCENARIO 2 - ACCESSIBLE SEAT ALLOCATION
+
+PASS: Both candidates allocated
+PASS: Repeated allocation creates no new seats
+PASS: Unique candidates and reserved accessible seat
+
+SCENARIO 4 - ADMIT CARD CRASH RECOVERY
+
+PASS: Worker deliberately crashed after claiming a job
+PASS: Worker restarted successfully
+PASS: Both jobs completed with unique cards
+
+SCENARIO 7 - HUB UPLOAD RESUME AND DUPLICATES
+PASS: Duplicate batch reuses same batch
+PASS: Duplicate chunk is not counted twice
+PASS: Resumed upload completes
+
+SCENARIO 10 - SCORING AND ANSWER-KEY REVISION
+PASS: Original scoring job completed
+PASS: Revision scoring job completed
+PASS: Revision has audit information
+
+AUTOMATED TEST SUMMARY
+Passed: 15
+Failed: 0
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5c91868\x5cDocuments\x5cparikshahubPS C:\Users\91868\Documents\parikshahub> ]633;B
+PS>Stop-TranscriptGet-Content .\tests\scenario-smoke-results.txt -Tail 8
+>> TerminatingError(): "The term 'Stop-TranscriptGet-Content' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again."
+The term 'Stop-TranscriptGet-Content' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+Stop-TranscriptGet-Content : The term 'Stop-TranscriptGet-Content' is not recognized as the name of a cmdlet, function, script
+file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try
+again.
+At line:1 char:1
++ Stop-TranscriptGet-Content .\tests\scenario-smoke-results.txt -Tail 8
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Stop-TranscriptGet-Content:String) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+]633;D;1]633;A]633;P;Cwd=C:\x5cUsers\x5c91868\x5cDocuments\x5cparikshahubPS C:\Users\91868\Documents\parikshahub> ]633;B
+PS>Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261219102642
+**********************
